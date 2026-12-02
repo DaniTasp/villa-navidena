@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Villa Navideña</title>
+
+<style>
+
+body {
+margin: 0;
+overflow: hidden;
+background: #17263d;
+}
+
+canvas {
+display: block;
+touch-action: none;
+}
+
+#informacion {
+position: fixed;
+top: 20px;
+left: 20px;
+width: 340px;
+max-width: calc(100vw - 40px);
+box-sizing: border-box;
+padding: 18px;
+background: rgba(20, 19, 18, 0.88);
+border: 1px solid #b69b65;
+border-radius: 5px;
+color: #e8dfd1;
+font-family: Arial, sans-serif;
+z-index: 20;
+pointer-events: none;
+}
+
+#encabezado {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 10px;
+color: #cbb383;
+font-size: 10px;
+letter-spacing: 1px;
+}
+
+#contadorLugar {
+white-space: nowrap;
+}
+
+#linea {
+width: 48px;
+height: 3px;
+background: #982b35;
+margin-top: 12px;
+}
+
+#tituloLugar {
+font-family: Georgia, serif;
+font-size: 23px;
+font-weight: normal;
+color: #fff1d7;
+margin: 12px 0 8px;
+}
+
+#descripcionLugar {
+font-size: 14px;
+line-height: 1.5;
+margin: 0;
+}
+
+#referencia {
+border-top: 1px solid #64543b;
+margin-top: 14px;
+padding-top: 10px;
+font-size: 11px;
+font-style: italic;
+color: #cbb383;
+}
+
+#indicaciones {
+position: fixed;
+bottom: 20px;
+left: 20px;
+right: 80px;
+color: #ffffff;
+font-family: Arial, sans-serif;
+font-size: 12px;
+text-shadow: 1px 1px 4px black;
+pointer-events: none;
+z-index: 20;
+}
+
+@media (max-width: 600px) {
+
+#informacion {
+top: 12px;
+left: 12px;
+width: 280px;
+max-width: calc(100vw - 24px);
+padding: 12px;
+}
+
+#encabezado {
+font-size: 9px;
+letter-spacing: 0.5px;
+}
+
+#tituloLugar {
+font-size: 19px;
+}
+
+#descripcionLugar {
+font-size: 12px;
+}
+
+#referencia {
+font-size: 10px;
+}
+
+#indicaciones {
+font-size: 10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="informacion">
+
+<div id="encabezado">
+<span>ENTRE LUCES Y TRADICIONES</span>
+<span id="contadorLugar">01 / 13</span>
+</div>
+
+<div id="linea"></div>
+
+<h2 id="tituloLugar"></h2>
+
+<p id="descripcionLugar"></p>
+
+<div id="referencia">
+Inspirado en Tlalpujahua, Michoacán.
+</div>
+
+</div>
+
+<div id="indicaciones">
+Selecciona las esferas para avanzar y arrastra la pantalla para mirar alrededor.
+</div>
+
+<script type="importmap">
+{
+"imports": {
+"three": "./js/three.module.js",
+"OrbitControls": "./js/OrbitControls.js",
+"casa1": "./js/modulos/casa1.js",
+"casa2": "./js/modulos/casa2.js",
+"farol": "./js/modulos/farol.js",
+"mono": "./js/modulos/mono.js",
+"pino": "./js/modulos/pino.js",
+"camino": "./js/modulos/camino.js",
+"kiosco": "./js/modulos/kiosco.js",
+"arbusto": "./js/modulos/arbusto.js",
+"muneco": "./js/modulos/muneco.js",
+"fondo": "./js/modulos/fondo.js",
+"pinata": "./js/modulos/pinata.js",
+"cuerda": "./js/modulos/cuerda.js",
+"nochebuena": "./js/modulos/nochebuena.js",
+"serie": "./js/modulos/serie.js",
+"esfera": "./js/modulos/esfera.js",
+"casa1Nacimiento": "./js/modulos/casa1Nacimiento.js",
+"tapizado": "./js/modulos/tapizado.js",
+"casa2Ponche": "./js/modulos/casa2Ponche.js",
+"casa3Pinatas": "./js/modulos/casa3Pinatas.js",
+"casa4Tamales": "./js/modulos/casa4Tamales.js",
+"casa5Esferas": "./js/modulos/casa5Esferas.js",
+"casa6Pinos": "./js/modulos/casa6Pinos.js"
+}
+}
+</script>
+
+<script type="module" src="./js/modulos/modulos.js"></script>
+
+</body>
+</html>
